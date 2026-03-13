@@ -1,8 +1,6 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:weather_app/app/modules/home/widgets/info_tile_widget.dart';
-
 import '../../../data/models/weather_model.dart';
+import 'info_tile_widget.dart';
 
 class WeatherCardWidget extends StatelessWidget {
   final WeatherModel weather;

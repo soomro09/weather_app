@@ -12,6 +12,8 @@ class HomeView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
+    /// Get.find() grabs the controller already injected by HomeBinding
     final HomeController controller = Get.find<HomeController>();
 
     return Scaffold(
@@ -27,6 +29,7 @@ class HomeView extends StatelessWidget {
 
             const SizedBox(height: 30),
 
+            /// Obx watches observables and rebuilds only this section when isLoading, errorMessage or weather changes
             Obx(() {
               if (controller.isLoading.value) {
                 return const Center(
@@ -44,9 +47,9 @@ class HomeView extends StatelessWidget {
                 return const EmptyWidget();
               }
 
-              return WeatherCardWidget(
-                weather: controller.weather.value!,
-              );
+              /// weather stored in local variable to safely avoid null check operator on observable
+              final weather = controller.weather.value!;
+              return WeatherCardWidget(weather: weather);
             }),
           ],
         ),

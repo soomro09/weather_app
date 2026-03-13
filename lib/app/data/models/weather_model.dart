@@ -13,13 +13,14 @@ class WeatherModel {
     required this.windSpeed,
   });
 
+  /// factory constructor maps raw API JSON to clean Dart object
   factory WeatherModel.fromJson(Map<String, dynamic> json) {
     return WeatherModel(
-      cityName: json['name'],
-      temperature: json['main']['temp'].toDouble(),
-      humidity: json['main']['humidity'],
-      description: json['weather'][0]['description'],
-      windSpeed: json['wind']['speed'].toDouble(),
+      cityName: json['name'], /// Lahore
+      temperature: json['main']['temp'].toDouble(), /// 24.5
+      humidity: json['main']['humidity'],  /// 50
+      description: json['weather'][0]['description'], /// sunny, [0] because weather is list
+      windSpeed: json['wind']['speed'].toDouble(), /// 2.5
     );
   }
 }

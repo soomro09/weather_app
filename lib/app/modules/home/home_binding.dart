@@ -1,12 +1,11 @@
-import 'package:get/get_core/src/get_main.dart';
-import 'package:get/get_instance/src/bindings_interface.dart';
-import 'package:get/get_instance/src/extension_instance.dart';
-
+import 'package:get/get.dart';
 import 'home_controller.dart';
 
 class HomeBinding extends Bindings {
   @override
   void dependencies() {
+
+    /// lazyPut creates HomeController only when first needed saves memory
     Get.lazyPut(() => HomeController());
   }
 }
