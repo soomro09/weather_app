@@ -18,7 +18,7 @@ class WeatherProvider {
       queryParameters: {
 
         /// appid added to every request automatically so no repetition is needed
-        'appid': '1c3d03f9daf8b65aab32216cad0680e6',
+        'appid': 'API Key Here',
 
         /// metric = celsius | imperial = fahrenheit
         'units': 'metric',
