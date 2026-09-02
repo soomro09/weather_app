@@ -5,8 +5,11 @@ A minimal, clean weather app built with Flutter — fetches real-time weather da
 ## 🚀 Features
 
 ✅ Real-time weather data via API
+
 ✅ Clean, minimal UI
+
 ✅ Fast networking with Dio
+
 ✅ Reactive state management with GetX
 
 ## 🛠️ Tech Stack
