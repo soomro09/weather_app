@@ -1,16 +1,25 @@
-# weather_app
+# ☀️ Weather App
 
-A new Flutter project.
+A minimal, clean weather app built with Flutter — fetches real-time weather data from a public weather API and displays current conditions.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+✅ Real-time weather data via API
+✅ Clean, minimal UI
+✅ Fast networking with Dio
+✅ Reactive state management with GetX
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Framework:** Flutter (Dart)
+- **State Management:** GetX
+- **Networking:** Dio
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📦 Getting Started
+
+```
+git clone https://github.com/soomro09/weather_app.git
+cd weather_app
+flutter pub get
+flutter run
+```
